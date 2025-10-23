@@ -1,0 +1,1 @@
+// Placeholder for analyzed assets route

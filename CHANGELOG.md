@@ -1,0 +1,1 @@
+Changelog extracted from mexc-autotrade.txt

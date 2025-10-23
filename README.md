@@ -1,0 +1,1 @@
+Readme extracted from mexc-autotrade.txt

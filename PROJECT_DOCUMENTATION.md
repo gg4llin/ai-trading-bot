@@ -1,0 +1,1 @@
+Project documentation extracted from mexc-autotrade.txt

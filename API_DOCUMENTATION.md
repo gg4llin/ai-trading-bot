@@ -1,0 +1,1 @@
+API documentation extracted from mexc-autotrade.txt
